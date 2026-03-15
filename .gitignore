@@ -1,0 +1,8 @@
+.DS_Store
+data/.DS_Store
+data/00_real_data/99_movie_stimulus
+data/old
+scripts/old
+.venv/
+scripts/.jupyter/
+scripts/.ipynb_checkpoints/
