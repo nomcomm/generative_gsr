@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Excluded: time stamps exceed the duration of the film (319.4 s).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 3.5,
+   "description": "Sudden lightning strike and sound as Gus creates a kitten."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 3.0,
+   "description": "Another lightning strike as Gus creates a puppy."
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 2.5,
+   "description": "Sudden loud crying from the newly created human baby."
+  },
+  {
+   "timestamp_sec": 104,
+   "intensity": 3.5,
+   "description": "Dark cloud reveals a crocodile that suddenly snaps its jaws."
+  },
+  {
+   "timestamp_sec": 128,
+   "intensity": 4.0,
+   "description": "Crocodile suddenly snaps aggressively at the stork (Peck)."
+  },
+  {
+   "timestamp_sec": 202,
+   "intensity": 3.0,
+   "description": "Lightning strike as a ram is created."
+  },
+  {
+   "timestamp_sec": 204,
+   "intensity": 4.5,
+   "description": "The ram suddenly headbutts Peck, causing a physical shock."
+  },
+  {
+   "timestamp_sec": 240,
+   "intensity": 3.0,
+   "description": "Lightning strike as a porcupine is created."
+  },
+  {
+   "timestamp_sec": 242,
+   "intensity": 4.5,
+   "description": "Porcupine lands on Peck's face, causing a painful physical shock."
+  },
+  {
+   "timestamp_sec": 299,
+   "intensity": 3.0,
+   "description": "Sudden reveal of a shark being created."
+  },
+  {
+   "timestamp_sec": 312,
+   "intensity": 4.5,
+   "description": "The shark suddenly bites Peck."
+  },
+  {
+   "timestamp_sec": 338,
+   "intensity": 4.0,
+   "description": "Major emotional shift: Gus starts crying, triggering a loud thunderstorm."
+  },
+  {
+   "timestamp_sec": 409,
+   "intensity": 3.5,
+   "description": "Peck returns and suddenly puts on football gear (surprise/resolution)."
+  },
+  {
+   "timestamp_sec": 426,
+   "intensity": 3.0,
+   "description": "Lightning strike as an electric eel is created."
+  },
+  {
+   "timestamp_sec": 427,
+   "intensity": 4.5,
+   "description": "The electric eel strongly shocks Peck."
+  }
+ ]
+}

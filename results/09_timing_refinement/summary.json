@@ -1,0 +1,51 @@
+{
+  "published_r": 0.2982038308913444,
+  "published_hits": 5,
+  "n_audiences": 60,
+  "by_model": [
+    {
+      "model": "gemini-3.1-pro",
+      "n_events": 12.5,
+      "content_match_6s": 0.879,
+      "exact_within_1s": 0.749,
+      "median_offset_to_published_s": 0.562,
+      "r_as_is": 0.19,
+      "r_snapped": 0.188,
+      "r_verified": 0.187,
+      "hits_as_is": 3.0,
+      "hits_snapped": 2.125,
+      "hits_verified": 3.25
+    },
+    {
+      "model": "gemini-4-argon",
+      "n_events": 23.0,
+      "content_match_6s": 0.724,
+      "exact_within_1s": 0.585,
+      "median_offset_to_published_s": 0.833,
+      "r_as_is": 0.279,
+      "r_snapped": 0.202,
+      "r_verified": 0.303,
+      "hits_as_is": 5.333,
+      "hits_snapped": 3.667,
+      "hits_verified": 5.667
+    }
+  ],
+  "coverage": [
+    {
+      "model": "gemini-3.1-pro",
+      "n_runs": 8,
+      "n_runs_with_opening": 0,
+      "n_runs_with_dark_cloud": 0,
+      "r_as_is": 0.191,
+      "r_with_added": 0.216
+    },
+    {
+      "model": "gemini-4-argon",
+      "n_runs": 3,
+      "n_runs_with_opening": 3,
+      "n_runs_with_dark_cloud": 3,
+      "r_as_is": 0.282,
+      "r_with_added": null
+    }
+  ]
+}

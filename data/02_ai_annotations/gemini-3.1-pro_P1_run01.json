@@ -1,0 +1,81 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 1.5,
+   "description": "Cloud creates a kitten with a sudden zap of lightning."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 1.5,
+   "description": "Cloud creates a puppy with a sudden zap of lightning."
+  },
+  {
+   "timestamp_sec": 64,
+   "intensity": 2.0,
+   "description": "Dark cloud creates a crocodile, introducing a visual and tonal shift."
+  },
+  {
+   "timestamp_sec": 90,
+   "intensity": 3.0,
+   "description": "The crocodile suddenly snaps at the stork's beak."
+  },
+  {
+   "timestamp_sec": 124,
+   "intensity": 3.5,
+   "description": "The stork is unexpectedly headbutted by the heavy ram."
+  },
+  {
+   "timestamp_sec": 161,
+   "intensity": 3.0,
+   "description": "The stork is handed the prickly porcupine, reacting to the painful stimulus."
+  },
+  {
+   "timestamp_sec": 179,
+   "intensity": 2.5,
+   "description": "Visual shock as the stork returns heavily injured, covered in porcupine quills."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 4.0,
+   "description": "The dark cloud creates a shark which aggressively snaps at the stork."
+  },
+  {
+   "timestamp_sec": 200,
+   "intensity": 2.0,
+   "description": "Emotional shift as the stork abandons the dark cloud, leaving it looking betrayed."
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 4.5,
+   "description": "Peak arousal: The dark cloud turns black in anger, releasing loud thunder and bright lightning."
+  },
+  {
+   "timestamp_sec": 227,
+   "intensity": 2.5,
+   "description": "The stork unexpectedly returns to the dark cloud, providing a moment of relief."
+  },
+  {
+   "timestamp_sec": 232,
+   "intensity": 2.0,
+   "description": "The dark cloud begins to cry heavily, creating a sudden downpour."
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 2.5,
+   "description": "The stork puts on the protective football gear, a humorous and visually surprising resolution."
+  },
+  {
+   "timestamp_sec": 267,
+   "intensity": 4.5,
+   "description": "Peak arousal: The dark cloud creates an electric eel that immediately shocks the stork."
+  }
+ ]
+}

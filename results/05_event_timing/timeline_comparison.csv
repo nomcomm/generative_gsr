@@ -1,0 +1,9 @@
+timeline,r_mean,r_sd
+AI timeline (as published),0.2989934143728694,0.022476682692297398
+"AI timeline, equal weights",0.305079852631087,0.04002136492052499
+low-level: 15 strongest audiovisual transients,-0.02862845321901315,0.03761250547672397
+"AI + low-level (union, equal weights)",0.21883193695942416,0.03420630453700244
+AI timeline snapped to nearest strong transient (<= 5 s),0.2690208253973091,0.023253773182539978
+continuous: audio onsets convolved,-0.026591179516732864,0.0
+continuous: visual change convolved,0.14721099289302178,0.0
+continuous: audio loudness convolved,0.1385067150998296,0.0

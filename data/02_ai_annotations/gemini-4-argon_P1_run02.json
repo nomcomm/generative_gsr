@@ -1,0 +1,141 @@
+{
+ "model": "gemini-4-argon",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 5,
+   "intensity": 0.8,
+   "description": "Pixar lamp hops into frame with mechanical sound effects."
+  },
+  {
+   "timestamp_sec": 9,
+   "intensity": 1.2,
+   "description": "Upbeat orchestral music begins with a bright visual cut to the sky."
+  },
+  {
+   "timestamp_sec": 26,
+   "intensity": 1.5,
+   "description": "Electrical zapping sound and flash as cloud creates a kitten."
+  },
+  {
+   "timestamp_sec": 39,
+   "intensity": 1.6,
+   "description": "Sudden loud crying of a newborn human baby."
+  },
+  {
+   "timestamp_sec": 54,
+   "intensity": 1.4,
+   "description": "Music shifts to somber trombone; visual cut to lonely grey cloud (Gus)."
+  },
+  {
+   "timestamp_sec": 63,
+   "intensity": 1.8,
+   "description": "Electrical zap reveals a dangerous baby alligator."
+  },
+  {
+   "timestamp_sec": 66,
+   "intensity": 2.1,
+   "description": "Alligator suddenly snaps its jaws onto Gus's finger."
+  },
+  {
+   "timestamp_sec": 74,
+   "intensity": 1.2,
+   "description": "Stork (Peck) swoops in to land on the cloud."
+  },
+  {
+   "timestamp_sec": 89,
+   "intensity": 3.2,
+   "description": "Alligator lunges and chomps onto Peck's head, thrashing violently."
+  },
+  {
+   "timestamp_sec": 104,
+   "intensity": 1.5,
+   "description": "Heavy bundle drops suddenly, dragging Peck down out of frame."
+  },
+  {
+   "timestamp_sec": 122,
+   "intensity": 2.0,
+   "description": "Electrical spark reveals a baby bighorn sheep."
+  },
+  {
+   "timestamp_sec": 130,
+   "intensity": 1.8,
+   "description": "Visual cut reveals Peck flying while clamped inside the sheep's mouth."
+  },
+  {
+   "timestamp_sec": 149,
+   "intensity": 3.4,
+   "description": "Baby ram violently headbutts Peck inside the delivery sack."
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 2.2,
+   "description": "Electrical zap reveals a spiky baby porcupine."
+  },
+  {
+   "timestamp_sec": 162,
+   "intensity": 3.5,
+   "description": "Porcupine quills shoot into Peck's face; Peck screams in pain."
+  },
+  {
+   "timestamp_sec": 183,
+   "intensity": 2.4,
+   "description": "Gus yanks two fistfuls of quills out of Peck's face."
+  },
+  {
+   "timestamp_sec": 188,
+   "intensity": 1.8,
+   "description": "Gus pulls the final quill off the tip of Peck's beak."
+  },
+  {
+   "timestamp_sec": 191,
+   "intensity": 4.2,
+   "description": "Gus unveils a baby shark that immediately lunges and snaps at Peck."
+  },
+  {
+   "timestamp_sec": 199,
+   "intensity": 2.0,
+   "description": "Peck trembles in fear and backs away from Gus."
+  },
+  {
+   "timestamp_sec": 208,
+   "intensity": 2.6,
+   "description": "Gus sees Peck visiting a pink cloud neighbor, triggering feelings of betrayal."
+  },
+  {
+   "timestamp_sec": 217,
+   "intensity": 3.8,
+   "description": "Gus erupts in anger with loud thunderclaps and lightning bolts."
+  },
+  {
+   "timestamp_sec": 233,
+   "intensity": 2.5,
+   "description": "Gus breaks down crying, triggering a heavy downpour of rain."
+  },
+  {
+   "timestamp_sec": 239,
+   "intensity": 1.5,
+   "description": "A white feather drifts past Gus's face, catching his attention."
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 3.0,
+   "description": "Plot twist: Peck reveals he is wearing football helmet and pads for protection."
+  },
+  {
+   "timestamp_sec": 257,
+   "intensity": 2.2,
+   "description": "Gus scoops Peck up into an emotional, joyful hug."
+  },
+  {
+   "timestamp_sec": 267,
+   "intensity": 3.6,
+   "description": "Peck holds an electric eel and gets violently electrocuted with a loud buzz and flash."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "model": "gemini-4-argon",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 10,
+   "intensity": 1.2,
+   "description": "Sudden fade-in from black to bright sky with upbeat music and storks flying."
+  },
+  {
+   "timestamp_sec": 26,
+   "intensity": 1.5,
+   "description": "First electrical zap sound and visual flash to create a kitten."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 1.3,
+   "description": "Second electrical zap sound and visual flash to create a puppy."
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 1.6,
+   "description": "Sudden cut to a loudly crying human baby."
+  },
+  {
+   "timestamp_sec": 54,
+   "intensity": 1.5,
+   "description": "Music shifts to melancholic tone as camera pans down to the lonely grey cloud (Gus)."
+  },
+  {
+   "timestamp_sec": 63,
+   "intensity": 2.0,
+   "description": "Gus zaps a baby alligator into existence, which immediately snaps its jaws."
+  },
+  {
+   "timestamp_sec": 90,
+   "intensity": 3.2,
+   "description": "The alligator lunges and bites down completely over the stork's head."
+  },
+  {
+   "timestamp_sec": 93,
+   "intensity": 2.5,
+   "description": "The stork thrashes in panic and slams its head against the cloud."
+  },
+  {
+   "timestamp_sec": 110,
+   "intensity": 1.4,
+   "description": "Gus uses lightning to form a baby bighorn sheep."
+  },
+  {
+   "timestamp_sec": 123,
+   "intensity": 3.5,
+   "description": "The baby ram violently headbutts the stork, sending it flying backward."
+  },
+  {
+   "timestamp_sec": 131,
+   "intensity": 1.5,
+   "description": "The battered stork watches another bird happily interact with a cute puppy."
+  },
+  {
+   "timestamp_sec": 149,
+   "intensity": 2.8,
+   "description": "The ram violently kicks the stork from inside the delivery sack."
+  },
+  {
+   "timestamp_sec": 161,
+   "intensity": 3.4,
+   "description": "The stork hugs a baby porcupine and gets its face filled with quills."
+  },
+  {
+   "timestamp_sec": 164,
+   "intensity": 2.6,
+   "description": "The porcupine lands on the stork's back, embedding more quills as the stork screams."
+  },
+  {
+   "timestamp_sec": 183,
+   "intensity": 2.2,
+   "description": "Gus uses cloud-tweezers to yank the quills out of the stork's face."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 4.2,
+   "description": "Jump scare: Gus reveals a baby shark that lunges and snaps its jaws at the stork."
+  },
+  {
+   "timestamp_sec": 203,
+   "intensity": 2.5,
+   "description": "The terrified stork abandons Gus and flies away to a safe pink cloud."
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 3.8,
+   "description": "Gus becomes enraged, turning dark and shooting loud lightning bolts downward."
+  },
+  {
+   "timestamp_sec": 233,
+   "intensity": 2.8,
+   "description": "Gus breaks down crying, releasing a loud torrential downpour of rain."
+  },
+  {
+   "timestamp_sec": 244,
+   "intensity": 2.4,
+   "description": "The stork unexpectedly returns to Gus carrying a bundle."
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 3.0,
+   "description": "The stork puts on football armor (helmet and shoulder pads) to continue working with Gus."
+  },
+  {
+   "timestamp_sec": 267,
+   "intensity": 3.6,
+   "description": "Gus hands the armored stork an electric eel, which immediately electrocutes the bird."
+  }
+ ]
+}

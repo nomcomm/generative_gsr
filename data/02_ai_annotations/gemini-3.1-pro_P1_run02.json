@@ -1,0 +1,81 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 2.5,
+   "description": "Lightning suddenly strikes the cloud to bring the kitten to life."
+  },
+  {
+   "timestamp_sec": 64,
+   "intensity": 2.0,
+   "description": "The baby crocodile suddenly snaps its jaws."
+  },
+  {
+   "timestamp_sec": 81,
+   "intensity": 3.0,
+   "description": "The crocodile snaps aggressively at the stork's neck."
+  },
+  {
+   "timestamp_sec": 91,
+   "intensity": 4.0,
+   "description": "The crocodile bites down hard on the stork's head (sharp visual/empathetic startle)."
+  },
+  {
+   "timestamp_sec": 125,
+   "intensity": 4.5,
+   "description": "The baby ram forcefully headbutts the stork in the stomach."
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 2.5,
+   "description": "Another sudden lightning strike as the porcupine is created."
+  },
+  {
+   "timestamp_sec": 163,
+   "intensity": 4.0,
+   "description": "The porcupine suddenly expands its quills into the stork's face."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 3.0,
+   "description": "The cloud presents a shark, causing the stork to panic and flee."
+  },
+  {
+   "timestamp_sec": 197,
+   "intensity": 1.5,
+   "description": "The stork approaches a different, pink cloud (orientation to a new scene/character interaction)."
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 4.5,
+   "description": "The dark cloud erupts in a loud, bright thunderstorm due to anger/sadness."
+  },
+  {
+   "timestamp_sec": 227,
+   "intensity": 2.0,
+   "description": "The stork unexpectedly returns to the dark cloud."
+  },
+  {
+   "timestamp_sec": 233,
+   "intensity": 2.5,
+   "description": "The dark cloud begins to cry heavily (emotional shift/empathy trigger)."
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 3.0,
+   "description": "The stork reveals and puts on football armor (humorous/surprising narrative beat)."
+  },
+  {
+   "timestamp_sec": 268,
+   "intensity": 5.0,
+   "description": "The electric eel delivers a massive visual and auditory shock to the stork."
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 3.5,
+   "description": "Sudden, loud crack of lightning as the cloud creates a kitten (startle response)."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 3.0,
+   "description": "Another loud crack of lightning as the cloud creates a puppy (startle response)."
+  },
+  {
+   "timestamp_sec": 64,
+   "intensity": 2.5,
+   "description": "Dark cloud reveals a baby crocodile, which suddenly bites the cloud's hand (surprise/orientation)."
+  },
+  {
+   "timestamp_sec": 89,
+   "intensity": 3.5,
+   "description": "The baby crocodile bites the stork and violently thrashes it around (tension/sympathetic arousal)."
+  },
+  {
+   "timestamp_sec": 122,
+   "intensity": 3.5,
+   "description": "Loud crack of lightning as the dark cloud creates a ram (startle response)."
+  },
+  {
+   "timestamp_sec": 124,
+   "intensity": 4.0,
+   "description": "The baby ram suddenly headbutts the stork in the stomach (shock/empathetic pain)."
+  },
+  {
+   "timestamp_sec": 159,
+   "intensity": 3.5,
+   "description": "Loud crack of lightning as the dark cloud creates a porcupine (startle response)."
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 4.0,
+   "description": "The porcupine expands, instantly filling the stork with spikes (shock/empathetic pain)."
+  },
+  {
+   "timestamp_sec": 173,
+   "intensity": 3.0,
+   "description": "The stork attempts to grab the porcupine bundle and is spiked again (tension/anticipatory pain)."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 4.5,
+   "description": "The cloud reveals a baby shark, which instantly lunges and bites the stork's head (peak startle/shock)."
+  },
+  {
+   "timestamp_sec": 215,
+   "intensity": 4.0,
+   "description": "The dark cloud becomes visibly angry/upset, accompanied by a loud, sudden crash of thunder and lightning (strong emotional shift/startle)."
+  },
+  {
+   "timestamp_sec": 234,
+   "intensity": 3.0,
+   "description": "The dark cloud begins to sob heavily and rain pours down (strong empathetic/sadness emotional shift)."
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 2.5,
+   "description": "The stork returns and reveals it has put on a football helmet and pads (surprise/relief orientation)."
+  },
+  {
+   "timestamp_sec": 266,
+   "intensity": 3.5,
+   "description": "Loud crack of lightning as the dark cloud creates an electric eel (startle response)."
+  },
+  {
+   "timestamp_sec": 268,
+   "intensity": 4.5,
+   "description": "The electric eel repeatedly shocks the stork (peak arousal/empathetic pain)."
+  }
+ ]
+}

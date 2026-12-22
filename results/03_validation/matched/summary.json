@@ -1,0 +1,142 @@
+{
+  "mode": "matched",
+  "reference": {
+    "r_example": 0.2822,
+    "p_circular_shift": 0.0,
+    "null_95th": 0.1894,
+    "r_mean_1000": 0.2939,
+    "r_sd_1000": 0.025,
+    "r_2p5": 0.2443,
+    "r_97p5": 0.3394,
+    "splithalf_real": 0.6245,
+    "splithalf_synth": 0.8402,
+    "reliability_real_mean_SB": 0.7689,
+    "reliability_synth_mean_SB": 0.9132,
+    "noise_ceiling": 0.8379,
+    "r_over_ceiling": 0.3507
+  },
+  "global_lag": {
+    "r_lag0": 0.2822,
+    "r_max": 0.2854,
+    "lag_at_max_s": 0.3
+  },
+  "windowed_cotimed": {
+    "n_windows": 58,
+    "median_r": 0.3646,
+    "frac_windows_positive": 0.8448,
+    "frac_windows_above_null95": 0.1897,
+    "expected_frac_by_chance": 0.05,
+    "significant_window_centers_s": [
+      15.0,
+      95.0,
+      110.0,
+      115.0,
+      120.0,
+      175.0,
+      180.0,
+      185.0,
+      190.0,
+      195.0,
+      200.0
+    ]
+  },
+  "random_timelines": {
+    "r_mean": 0.0029,
+    "r_95th": 0.1926,
+    "p_ai_vs_random": 0.003
+  },
+  "variants": [
+    {
+      "variant": "published",
+      "r_mean": 0.294,
+      "r_sd": 0.026
+    },
+    {
+      "variant": "unweighted (all intensities = 1)",
+      "r_mean": 0.309,
+      "r_sd": 0.035
+    },
+    {
+      "variant": "strong events only (intensity >= 2, 8 events)",
+      "r_mean": 0.243,
+      "r_sd": 0.026
+    },
+    {
+      "variant": "peak events only (intensity = 3, 2 events)",
+      "r_mean": -0.021,
+      "r_sd": 0.036
+    },
+    {
+      "variant": "no spontaneous responses",
+      "r_mean": 0.3,
+      "r_sd": 0.015
+    },
+    {
+      "variant": "faster IRF (rise 0.5 s, decay 2 s)",
+      "r_mean": 0.273,
+      "r_sd": 0.029
+    },
+    {
+      "variant": "slower IRF (rise 1.0 s, decay 5 s)",
+      "r_mean": 0.279,
+      "r_sd": 0.025
+    }
+  ],
+  "event_level": {
+    "n_events": 15,
+    "n_positive": 12,
+    "n_sig_fdr_positive": 4,
+    "spearman_intensity_vs_response": -0.0991,
+    "p": 0.7254
+  },
+  "peaks_traced_back": {
+    "peak_times_s": [
+      3.0,
+      14.6,
+      94.6,
+      127.2,
+      154.8,
+      228.8,
+      282.4,
+      298.0
+    ],
+    "traced_to_s": [
+      -1.5,
+      10.0,
+      90.2,
+      122.7,
+      150.2,
+      224.4,
+      278.0,
+      293.4
+    ],
+    "nearest_event_dist_s": [
+      11.5,
+      0.1,
+      0.2,
+      0.7,
+      9.8,
+      6.3,
+      10.9,
+      26.4
+    ],
+    "hits_within_5s": 3,
+    "random_timelines_mean_hits": 2.846,
+    "p": 0.615
+  },
+  "checks": {
+    "r_mean_by_highpass_cutoff": {
+      "0.01 Hz": 0.1639,
+      "0.02 Hz": 0.1837,
+      "0.03 Hz": 0.2167,
+      "0.05 Hz": 0.2933,
+      "0.07 Hz": 0.3279,
+      "0.1 Hz": 0.3041,
+      "0.15 Hz": 0.2151,
+      "0.2 Hz": 0.1359,
+      "no filter": 0.1423
+    },
+    "n_audiences_cutoff": 200,
+    "splithalf_real_20000_splits": 0.6267
+  }
+}

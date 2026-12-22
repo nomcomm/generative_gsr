@@ -1,0 +1,71 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 2.0,
+   "description": "White cloud shapes a kitten; accompanied by a distinct electrical 'zap' sound and visual flash."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 2.0,
+   "description": "White cloud shapes a puppy; another clear electrical zap and flash."
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 2.0,
+   "description": "White cloud shapes a baby; electrical zap followed immediately by sudden crying."
+  },
+  {
+   "timestamp_sec": 89,
+   "intensity": 2.5,
+   "description": "Crocodile aggressively snaps its jaws at the stork; sudden sharp sound causing an orienting/startle response."
+  },
+  {
+   "timestamp_sec": 94,
+   "intensity": 4.0,
+   "description": "Crocodile violently bites the stork's neck; accompanied by a loud, sudden scream and frantic movement."
+  },
+  {
+   "timestamp_sec": 122,
+   "intensity": 4.5,
+   "description": "Stork is struck by a large, unexpected bolt of lightning; highly intense visual flash and loud crack."
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 2.0,
+   "description": "Dark cloud shapes a porcupine; minor electrical spark and crackle."
+  },
+  {
+   "timestamp_sec": 164,
+   "intensity": 3.5,
+   "description": "Stork is suddenly stabbed in the face by porcupine quills; elicits a sharp, painful startle reaction."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 4.5,
+   "description": "Shark jump scare; stork visualizes an attack featuring a sudden red screen flash and loud, violent crunching audio."
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 4.5,
+   "description": "Massive, unexpected lightning strike and booming thunderclap as the dark cloud begins a storm; peak auditory startle."
+  },
+  {
+   "timestamp_sec": 266,
+   "intensity": 2.5,
+   "description": "Dark cloud shapes an electric eel; distinct crackling electrical sound."
+  },
+  {
+   "timestamp_sec": 268,
+   "intensity": 3.0,
+   "description": "Electric eel discharges, shocking the stork; continuous loud electrical noise and sudden visual flashing."
+  }
+ ]
+}

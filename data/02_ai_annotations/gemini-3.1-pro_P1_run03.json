@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 2.5,
+   "description": "Sudden lightning strike as a cloud creates a kitten."
+  },
+  {
+   "timestamp_sec": 64,
+   "intensity": 3.0,
+   "description": "Crocodile suddenly snaps its jaws at the dark cloud (Gus)."
+  },
+  {
+   "timestamp_sec": 88,
+   "intensity": 4.5,
+   "description": "Crocodile abruptly bites the stork (Peck) on the head; high physical startle/pain indicator."
+  },
+  {
+   "timestamp_sec": 123,
+   "intensity": 4.0,
+   "description": "Bighorn sheep ram suddenly headbutts the stork, causing a sharp impact."
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 3.5,
+   "description": "Stork is suddenly pricked by the porcupine's quills; physical shock/pain."
+  },
+  {
+   "timestamp_sec": 191,
+   "intensity": 3.5,
+   "description": "Shark suddenly snaps its jaws aggressively at the stork."
+  },
+  {
+   "timestamp_sec": 217,
+   "intensity": 4.2,
+   "description": "Sudden, loud thunderclap and visual shift as the cloud (Gus) becomes angry and starts a storm; major emotional and sensory shift."
+  },
+  {
+   "timestamp_sec": 234,
+   "intensity": 3.0,
+   "description": "Cloud is crying heavily, representing a peak in negative emotional arousal and atmospheric tension."
+  },
+  {
+   "timestamp_sec": 244,
+   "intensity": 2.0,
+   "description": "Stork suddenly returns through the clouds; orientation response and emotional relief."
+  },
+  {
+   "timestamp_sec": 266,
+   "intensity": 4.8,
+   "description": "Electric eel powerfully shocks the stork; strong visual flash, audio cue, and implied physical shock."
+  }
+ ]
+}

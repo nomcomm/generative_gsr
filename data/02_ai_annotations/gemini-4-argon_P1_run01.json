@@ -1,0 +1,116 @@
+{
+ "model": "gemini-4-argon",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 5,
+   "intensity": 0.8,
+   "description": "Pixar lamp hops into frame with audio cues"
+  },
+  {
+   "timestamp_sec": 9,
+   "intensity": 1.2,
+   "description": "Sudden visual cut from black to bright sky with upbeat music"
+  },
+  {
+   "timestamp_sec": 26,
+   "intensity": 1.5,
+   "description": "Electrical zap sound and flash creating a kitten"
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 1.8,
+   "description": "Sudden loud crying of a baby"
+  },
+  {
+   "timestamp_sec": 54,
+   "intensity": 1.4,
+   "description": "Visual and musical shift to the lonely dark gray cloud"
+  },
+  {
+   "timestamp_sec": 62,
+   "intensity": 2.0,
+   "description": "Sharp electrical zap as dark cloud creates an alligator"
+  },
+  {
+   "timestamp_sec": 65,
+   "intensity": 2.2,
+   "description": "Alligator snaps jaws loudly on cloud's hand"
+  },
+  {
+   "timestamp_sec": 80,
+   "intensity": 1.8,
+   "description": "Cloud suddenly grabs the stork mid-air for a hug"
+  },
+  {
+   "timestamp_sec": 90,
+   "intensity": 3.2,
+   "description": "Alligator lunges and chomps down over the stork's head"
+  },
+  {
+   "timestamp_sec": 112,
+   "intensity": 2.4,
+   "description": "Charred stork coughs up a cloud of smoke"
+  },
+  {
+   "timestamp_sec": 122,
+   "intensity": 3.5,
+   "description": "Baby ram violently headbutts the stork"
+  },
+  {
+   "timestamp_sec": 149,
+   "intensity": 3.4,
+   "description": "Ram headbutts the stork from inside the delivery sack"
+  },
+  {
+   "timestamp_sec": 161,
+   "intensity": 3.8,
+   "description": "Stork is impaled by porcupine quills and screams loudly"
+  },
+  {
+   "timestamp_sec": 183,
+   "intensity": 2.6,
+   "description": "Cloud yanks quills out of stork's face, causing a yelp"
+  },
+  {
+   "timestamp_sec": 191,
+   "intensity": 4.2,
+   "description": "Cloud reveals a baby shark that snaps its jaws at the stork"
+  },
+  {
+   "timestamp_sec": 204,
+   "intensity": 2.5,
+   "description": "Stork panics and flies away, abandoning the dark cloud"
+  },
+  {
+   "timestamp_sec": 217,
+   "intensity": 4.5,
+   "description": "Cloud erupts in anger with loud thunder and bright lightning bolts"
+  },
+  {
+   "timestamp_sec": 232,
+   "intensity": 2.8,
+   "description": "Cloud bursts into loud sobbing and heavy rain"
+  },
+  {
+   "timestamp_sec": 244,
+   "intensity": 2.0,
+   "description": "Stork unexpectedly returns to the sad cloud"
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 2.5,
+   "description": "Stork reveals it is wearing football armor"
+  },
+  {
+   "timestamp_sec": 267,
+   "intensity": 4.0,
+   "description": "Stork is violently electrocuted by an electric eel"
+  }
+ ]
+}

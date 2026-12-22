@@ -1,0 +1,11 @@
+{
+  "example_r": 0.2822,
+  "mean_r_1000": 0.2938527662606057,
+  "random_95th": 0.19260483260409533,
+  "splithalf_real": 0.627958007382572,
+  "splithalf_synth": 0.862743572012035,
+  "splithalf_example_real": 0.6297663108967024,
+  "splithalf_example_synth": 0.8555694063151211,
+  "peaks_hit": "5/8",
+  "windows_significant": "11/58"
+}

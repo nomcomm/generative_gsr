@@ -6,3 +6,4 @@ scripts/old
 .venv/
 scripts/.jupyter/
 scripts/.ipynb_checkpoints/
+results/*.log

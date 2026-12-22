@@ -1,0 +1,73 @@
+{
+  "n_peaks": 8,
+  "peak_times_s": [
+    14.8,
+    94.6,
+    127.3,
+    154.9,
+    169.4,
+    197.1,
+    228.5,
+    289.6
+  ],
+  "traced_back_s": [
+    10.3,
+    90.1,
+    122.8,
+    150.4,
+    165.0,
+    192.6,
+    224.0,
+    285.1
+  ],
+  "nearest_ai_event": [
+    10.0,
+    90.0,
+    122.0,
+    160.0,
+    163.0,
+    192.0,
+    218.0,
+    267.0
+  ],
+  "distance_to_nearest_ai_event_s": [
+    0.3,
+    0.1,
+    0.8,
+    9.6,
+    1.9,
+    0.6,
+    6.0,
+    18.1
+  ],
+  "window_pm2s": {
+    "peaks_with_ai_event": "5/8",
+    "backward_share": 0.625,
+    "backward_random_mean": 0.182,
+    "backward_p": 0.0039,
+    "ai_events_with_peak": "6/15",
+    "forward_share": 0.4,
+    "forward_random_mean": 0.107,
+    "forward_p": 0.003
+  },
+  "window_pm3s": {
+    "peaks_with_ai_event": "5/8",
+    "backward_share": 0.625,
+    "backward_random_mean": 0.261,
+    "backward_p": 0.0208,
+    "ai_events_with_peak": "6/15",
+    "forward_share": 0.4,
+    "forward_random_mean": 0.16,
+    "forward_p": 0.023
+  },
+  "window_pm5s": {
+    "peaks_with_ai_event": "5/8",
+    "backward_share": 0.625,
+    "backward_random_mean": 0.402,
+    "backward_p": 0.1484,
+    "ai_events_with_peak": "7/15",
+    "forward_share": 0.467,
+    "forward_random_mean": 0.27,
+    "forward_p": 0.0788
+  }
+}

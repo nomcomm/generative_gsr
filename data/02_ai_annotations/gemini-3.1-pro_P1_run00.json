@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": null,
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Reference annotation used for the main simulation (gsr_model.MOVIE_EVENTS).",
+ "events": [
+  {
+   "timestamp_sec": 10,
+   "intensity": 1.0,
+   "description": "Scene fades in from black to the sky; visual orientation"
+  },
+  {
+   "timestamp_sec": 26,
+   "intensity": 1.0,
+   "description": "Sudden lightning zap/audio pop as the kitten is created"
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 1.0,
+   "description": "Human baby suddenly starts crying loudly (auditory onset)"
+  },
+  {
+   "timestamp_sec": 55,
+   "intensity": 1.0,
+   "description": "Camera reveals the dark cloud; music sharply shifts to ominous"
+  },
+  {
+   "timestamp_sec": 64,
+   "intensity": 1.0,
+   "description": "Lightning zap creates the crocodile"
+  },
+  {
+   "timestamp_sec": 90,
+   "intensity": 2.0,
+   "description": "Crocodile suddenly bites the stork's beak (comedic violence/sharp visual)"
+  },
+  {
+   "timestamp_sec": 122,
+   "intensity": 1.0,
+   "description": "Lightning zap creates the bighorn sheep"
+  },
+  {
+   "timestamp_sec": 124,
+   "intensity": 2.0,
+   "description": "Bighorn sheep violently headbutts the stork (impact)"
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 1.0,
+   "description": "Lightning zap creates the porcupine"
+  },
+  {
+   "timestamp_sec": 163,
+   "intensity": 2.0,
+   "description": "Porcupine lands on the stork; quills prick him (sharp reaction)"
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 2.0,
+   "description": "Shark is revealed; stork gasps and panics (strong emotional shift/fear response)"
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 3.0,
+   "description": "Massive thunderclap and lightning flash as the dark cloud erupts in crying"
+  },
+  {
+   "timestamp_sec": 244,
+   "intensity": 1.0,
+   "description": "Stork unexpectedly returns into frame (orientation/relief)"
+  },
+  {
+   "timestamp_sec": 251,
+   "intensity": 2.0,
+   "description": "Stork puts on the football helmet and pads (comedic beat)"
+  },
+  {
+   "timestamp_sec": 267,
+   "intensity": 3.0,
+   "description": "Electric eel fiercely shocks the stork (bright flash, loud zap)"
+  }
+ ]
+}

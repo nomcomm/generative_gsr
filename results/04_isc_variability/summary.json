@@ -1,0 +1,41 @@
+{
+  "real": {
+    "split_half": 0.628,
+    "loo_mean": 0.1601,
+    "pairwise": 0.033
+  },
+  "synthetic_published": {
+    "split_half": 0.8627,
+    "loo_mean": 0.3243,
+    "pairwise": 0.1137,
+    "r_with_real_mean": 0.3026
+  },
+  "individual": {
+    "real_vs_real_loo_mean": 0.1601,
+    "real_vs_synth_mean": 0.0681,
+    "ratio": 0.4251,
+    "n_viewers_positive_with_synth": 67
+  },
+  "grid_best_match": {
+    "dropout_mean": 0.0,
+    "noise_sd": 0.15,
+    "split_half": 0.6277,
+    "loo": 0.1615,
+    "pairwise": 0.0338,
+    "r_with_real_mean": 0.2578,
+    "r_sd": 0.0321
+  },
+  "synthetic_calibrated": {
+    "config": {
+      "dropout_mean": 0.0,
+      "noise_sd": 0.15
+    },
+    "split_half": 0.6426,
+    "loo_mean": 0.1681,
+    "pairwise": 0.036,
+    "r_with_real_mean": 0.2649,
+    "r_sd": 0.0401,
+    "r_2p5": 0.1813,
+    "r_97p5": 0.3372
+  }
+}

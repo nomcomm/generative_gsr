@@ -1,0 +1,74 @@
+{
+  "n_files": 12,
+  "tolerance_s": 2.0,
+  "n_synthetic_audiences_per_timeline": 100,
+  "real_peaks_traced_back_s": [
+    10.3,
+    90.1,
+    122.8,
+    150.4,
+    165.0,
+    192.6,
+    224.0,
+    285.1
+  ],
+  "groups": [
+    {
+      "model": "gemini-3.1-pro",
+      "prompt": "P1",
+      "n_runs": 9,
+      "mean_events": 12.778,
+      "test_retest_f1": 0.703,
+      "mean_r_with_real": 0.202,
+      "consensus_n_events": 11,
+      "consensus_r_with_real": 0.162,
+      "consensus_peak_hits": "3/8",
+      "consensus_onsets": [
+        26.0,
+        31.0,
+        64.0,
+        90.0,
+        123.0,
+        160.0,
+        192.0,
+        218.0,
+        233.0,
+        250.0,
+        267.0
+      ]
+    },
+    {
+      "model": "gemini-4-argon",
+      "prompt": "P1",
+      "n_runs": 3,
+      "mean_events": 23.0,
+      "test_retest_f1": 0.756,
+      "mean_r_with_real": 0.279,
+      "consensus_n_events": 20,
+      "consensus_r_with_real": 0.265,
+      "consensus_peak_hits": "5/8",
+      "consensus_onsets": [
+        5.0,
+        9.0,
+        26.0,
+        40.0,
+        54.0,
+        63.0,
+        90.0,
+        111.0,
+        122.0,
+        130.5,
+        149.0,
+        161.0,
+        183.0,
+        191.0,
+        203.5,
+        217.0,
+        233.0,
+        244.0,
+        250.0,
+        267.0
+      ]
+    }
+  ]
+}

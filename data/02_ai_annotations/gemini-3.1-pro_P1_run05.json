@@ -1,0 +1,61 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 25,
+   "intensity": 1.5,
+   "description": "Loud lightning crackle as a kitten is created."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 1.5,
+   "description": "Loud lightning crackle as a puppy is created."
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 1.5,
+   "description": "Human baby suddenly starts crying loudly."
+  },
+  {
+   "timestamp_sec": 89,
+   "intensity": 3.0,
+   "description": "Baby crocodile suddenly attacks and bites the stork's face."
+  },
+  {
+   "timestamp_sec": 123,
+   "intensity": 3.5,
+   "description": "Ram suddenly and violently headbutts the stork."
+  },
+  {
+   "timestamp_sec": 161,
+   "intensity": 4.0,
+   "description": "Porcupine suddenly pricks the stork's face and neck, causing visible pain."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 3.0,
+   "description": "Stork is terrified by the shark and panics, fleeing the scene."
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 4.8,
+   "description": "Cloud erupts into a violent thunderstorm with loud thunder, lightning, and heavy crying."
+  },
+  {
+   "timestamp_sec": 244,
+   "intensity": 2.0,
+   "description": "Stork unexpectedly returns, causing a sudden emotional shift to relief and happiness."
+  },
+  {
+   "timestamp_sec": 266,
+   "intensity": 4.0,
+   "description": "Electric eel repeatedly shocks the stork."
+  }
+ ]
+}

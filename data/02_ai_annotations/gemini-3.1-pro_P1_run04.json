@@ -1,0 +1,71 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 26,
+   "intensity": 2.0,
+   "description": "Cloud creates a kitten with a sudden lightning flash."
+  },
+  {
+   "timestamp_sec": 31,
+   "intensity": 1.5,
+   "description": "Cloud creates a puppy with another lightning flash."
+  },
+  {
+   "timestamp_sec": 40,
+   "intensity": 2.5,
+   "description": "Baby suddenly starts crying loudly."
+  },
+  {
+   "timestamp_sec": 64,
+   "intensity": 2.5,
+   "description": "Crocodile is created and abruptly snaps its jaws."
+  },
+  {
+   "timestamp_sec": 90,
+   "intensity": 4.0,
+   "description": "Crocodile suddenly bites the stork's head."
+  },
+  {
+   "timestamp_sec": 123,
+   "intensity": 3.5,
+   "description": "Ram unexpectedly headbutts the stork in the stomach."
+  },
+  {
+   "timestamp_sec": 160,
+   "intensity": 4.0,
+   "description": "Porcupine suddenly flares its sharp quills."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 4.5,
+   "description": "Shark is created and violently snaps at the stork."
+  },
+  {
+   "timestamp_sec": 216,
+   "intensity": 5.0,
+   "description": "A loud, sudden thunderclap and lightning strike from the cloud."
+  },
+  {
+   "timestamp_sec": 233,
+   "intensity": 3.5,
+   "description": "The cloud breaks down crying, accompanied by heavy rain."
+  },
+  {
+   "timestamp_sec": 250,
+   "intensity": 2.5,
+   "description": "The stork surprisingly reappears wearing football gear."
+  },
+  {
+   "timestamp_sec": 268,
+   "intensity": 4.5,
+   "description": "Electric eel is created and immediately shocks the stork."
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "model": "gemini-3.1-pro",
+ "interface": "Google AI Studio",
+ "date": "2026-12-06",
+ "temperature": "default (not set)",
+ "audio_included": true,
+ "prompt_id": "P1",
+ "notes": "Repeated run (new session, same prompt and video file).",
+ "events": [
+  {
+   "timestamp_sec": 27,
+   "intensity": 1.5,
+   "description": "White cloud creates a cute kitten (mild positive orientation)."
+  },
+  {
+   "timestamp_sec": 32,
+   "intensity": 1.5,
+   "description": "White cloud creates a cute puppy (mild positive orientation)."
+  },
+  {
+   "timestamp_sec": 48,
+   "intensity": 2.0,
+   "description": "Baby boy created and given a football helmet (humorous/cute orientation)."
+  },
+  {
+   "timestamp_sec": 66,
+   "intensity": 3.5,
+   "description": "Grey cloud creates a crocodile that suddenly snaps its jaws (startle/orientation)."
+  },
+  {
+   "timestamp_sec": 91,
+   "intensity": 4.0,
+   "description": "Crocodile snaps at and then bites the stork on the head (high arousal/startle)."
+  },
+  {
+   "timestamp_sec": 124,
+   "intensity": 4.5,
+   "description": "Bighorn sheep violently headbutts the stork (high arousal/startle/pain)."
+  },
+  {
+   "timestamp_sec": 161,
+   "intensity": 4.5,
+   "description": "Porcupine is presented and immediately pricks the stork (high arousal/startle/pain)."
+  },
+  {
+   "timestamp_sec": 192,
+   "intensity": 4.0,
+   "description": "A shark is presented and snaps aggressively at the terrified stork (high arousal/fear)."
+  },
+  {
+   "timestamp_sec": 194,
+   "intensity": 3.5,
+   "description": "Stork flies away without the bag, leaving the grey cloud looking heartbroken (strong emotional shift/sadness)."
+  },
+  {
+   "timestamp_sec": 218,
+   "intensity": 4.8,
+   "description": "Grey cloud gets angry and releases a loud, bright thunder and lightning strike (peak arousal/startle)."
+  },
+  {
+   "timestamp_sec": 233,
+   "intensity": 3.0,
+   "description": "Grey cloud breaks down and starts crying heavily (sustained emotional shift/sadness)."
+  },
+  {
+   "timestamp_sec": 244,
+   "intensity": 3.5,
+   "description": "Stork unexpectedly returns, revealing he didn't abandon the cloud (emotional shift/relief/surprise)."
+  },
+  {
+   "timestamp_sec": 268,
+   "intensity": 4.0,
+   "description": "An electric eel is created and intensely shocks the stork (high arousal/startle/humorous pain)."
+  }
+ ]
+}

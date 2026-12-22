@@ -1,0 +1,142 @@
+{
+  "n_samples_features": 6380,
+  "film_duration_s": 319.0,
+  "ai_vs_transients": {
+    "mean_transient_z_at_ai_onsets": 5.1258,
+    "random_mean": 3.9229,
+    "random_95th": 5.068,
+    "p": 0.0435
+  },
+  "per_event": {
+    "n_events_with_strong_transient_within_2s": 13,
+    "n_events_with_strong_transient_within_10s": 15,
+    "median_abs_offset_s": 0.7,
+    "real_delay_median_s": 3.0,
+    "real_delay_IQR_s": [
+      1.625,
+      6.125
+    ],
+    "model_assumed_delay_s": "latency 2.5 s (SD 1.5) + rise of the impulse response"
+  },
+  "timelines": [
+    {
+      "timeline": "AI timeline (as published)",
+      "r_mean": 0.299,
+      "r_sd": 0.022
+    },
+    {
+      "timeline": "AI timeline, equal weights",
+      "r_mean": 0.305,
+      "r_sd": 0.04
+    },
+    {
+      "timeline": "low-level: 15 strongest audiovisual transients",
+      "r_mean": -0.029,
+      "r_sd": 0.038
+    },
+    {
+      "timeline": "AI + low-level (union, equal weights)",
+      "r_mean": 0.219,
+      "r_sd": 0.034
+    },
+    {
+      "timeline": "AI timeline snapped to nearest strong transient (<= 5 s)",
+      "r_mean": 0.269,
+      "r_sd": 0.023
+    },
+    {
+      "timeline": "continuous: audio onsets convolved",
+      "r_mean": -0.027,
+      "r_sd": 0.0
+    },
+    {
+      "timeline": "continuous: visual change convolved",
+      "r_mean": 0.147,
+      "r_sd": 0.0
+    },
+    {
+      "timeline": "continuous: audio loudness convolved",
+      "r_mean": 0.139,
+      "r_sd": 0.0
+    }
+  ],
+  "lowlevel_top15_onsets_s": [
+    9.6,
+    84.6,
+    100.3,
+    116.2,
+    126.3,
+    140.5,
+    146.4,
+    168.2,
+    182.0,
+    194.6,
+    212.4,
+    228.8,
+    248.0,
+    279.8,
+    310.0
+  ],
+  "snapped_changes": [
+    {
+      "ai": 10,
+      "snapped": 9.6
+    },
+    {
+      "ai": 26,
+      "snapped": 26.35
+    },
+    {
+      "ai": 40,
+      "snapped": 40.4
+    },
+    {
+      "ai": 55,
+      "snapped": 55.8
+    },
+    {
+      "ai": 64,
+      "snapped": 64.25
+    },
+    {
+      "ai": 90,
+      "snapped": 88.85
+    },
+    {
+      "ai": 122,
+      "snapped": 124.15
+    },
+    {
+      "ai": 124,
+      "snapped": 124.15
+    },
+    {
+      "ai": 160,
+      "snapped": 158.75
+    },
+    {
+      "ai": 163,
+      "snapped": 162.1
+    },
+    {
+      "ai": 192,
+      "snapped": 192.3
+    },
+    {
+      "ai": 218,
+      "snapped": 218.7
+    },
+    {
+      "ai": 244,
+      "snapped": 244.1
+    },
+    {
+      "ai": 251,
+      "snapped": 248.05
+    },
+    {
+      "ai": 267,
+      "snapped": 265.55
+    }
+  ]
+}
