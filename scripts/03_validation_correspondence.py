@@ -152,7 +152,7 @@ np.savez_compressed(OUT / 'arrays.npz', synth_mat=synth_mat.astype('float32'), s
 variants = {
     'published': dict(),
     'unweighted (all intensities = 1)': dict(events=[(o, 1.0) for o, _ in gm.MOVIE_EVENTS]),
-    'strong events only (intensity >= 2, 8 events)': dict(events=[e for e in gm.MOVIE_EVENTS if e[1] >= 2]),
+    'strong events only (intensity >= 2, 7 events)': dict(events=[e for e in gm.MOVIE_EVENTS if e[1] >= 2]),
     'peak events only (intensity = 3, 2 events)': dict(events=[e for e in gm.MOVIE_EVENTS if e[1] >= 3]),
     'no spontaneous responses': dict(spont=False),
     'faster IRF (rise 0.5 s, decay 2 s)': dict(tau_rise=0.5, tau_decay=2.0),

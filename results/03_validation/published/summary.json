@@ -54,7 +54,7 @@
       "r_sd": 0.021
     },
     {
-      "variant": "strong events only (intensity >= 2, 8 events)",
+      "variant": "strong events only (intensity >= 2, 7 events)",
       "r_mean": 0.103,
       "r_sd": 0.016
     },
