@@ -1,9 +1,9 @@
 .DS_Store
-data/.DS_Store
+.ipynb_checkpoints/
+.jupyter/
+.venv/
 data/00_real_data/99_movie_stimulus
 data/old
 scripts/old
-.venv/
-scripts/.jupyter/
-scripts/.ipynb_checkpoints/
 results/*.log
+results/03_validation/published/arrays.npz
